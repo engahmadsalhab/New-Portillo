@@ -1,0 +1,12 @@
+node_modules/
+test-results/
+playwright-report/
+qa/perf-run.log
+*.log
+Thumbs.db
+.DS_Store
+
+screenshots/
+dist/
+_reference/
+qa/

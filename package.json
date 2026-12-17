@@ -1,0 +1,23 @@
+{
+  "name": "ahmad-salhab-portfolio",
+  "version": "2.1.0",
+  "private": true,
+  "description": "Premium bilingual portfolio and professional services website for Ahmad Salhab / Tech Hand Services",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/extract-i18n.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/extract-i18n.mjs && vite build && node scripts/build-standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test:e2e": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "gsap": "^3.13.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.56.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^7.0.0"
+  }
+}

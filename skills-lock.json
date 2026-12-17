@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "data-investigation": {
+      "commit": "a30ff33da809171784aca50d1b5978cebc2185f1",
+      "computedHash": "80fe727b287bdca4184bd9938412d27924647ec6ab6dfcd5f7618c5d7ebdaf09",
+      "skillPath": "skills/data-investigation/SKILL.md",
+      "source": "Kilo-Org/skills",
+      "sourceType": "github"
+    },
+    "debugging-snowflake-queries": {
+      "commit": "a30ff33da809171784aca50d1b5978cebc2185f1",
+      "computedHash": "6e89f78906450f36551db93e91c01d1642d7b7e3328d89e0356c70d6384847aa",
+      "skillPath": "skills/debugging-snowflake-queries/SKILL.md",
+      "source": "Kilo-Org/skills",
+      "sourceType": "github"
+    },
+    "jupyter-notebook": {
+      "commit": "a30ff33da809171784aca50d1b5978cebc2185f1",
+      "computedHash": "0622aeda8a37596aa93e5b6353df21cfa66e13851bedfdec6412da34cb9d3603",
+      "skillPath": "skills/jupyter-notebook/SKILL.md",
+      "source": "Kilo-Org/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

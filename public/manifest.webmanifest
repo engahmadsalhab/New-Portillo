@@ -1,0 +1,54 @@
+{
+  "name": "أحمد سلهب | مطور ويب ومختص دعم تقني",
+  "short_name": "أحمد سلهب",
+  "description": "مطور ويب ومختص دعم تقني في حمص، سوريا. إدخال بيانات، تنسيق مستندات ورسائل، WordPress، دعم تقني، تفريغ صوتي، وأدوات PDF وOCR.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "categories": ["business", "portfolio", "productivity"],
+  "icons": [
+    {
+      "src": "/assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "الخدمات",
+      "short_name": "الخدمات",
+      "url": "/#services",
+      "icons": [{ "src": "/assets/images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "طرق الدفع",
+      "short_name": "الدفع",
+      "url": "/#payments",
+      "icons": [{ "src": "/assets/images/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "تواصل",
+      "short_name": "تواصل",
+      "url": "/#contact",
+      "icons": [{ "src": "/assets/images/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
